@@ -1,0 +1,214 @@
+/* KPL WEBSITE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1424;
+    color: white;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background: #101d35;
+    padding: 20px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    width:  110px;
+    height: 75px;
+    object-fit: contain;
+    display:block;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #f5c542;
+}
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background:
+    linear-gradient(rgba(5,12,25,0.65), rgba(5,12,25,0.85)),
+    url("http://127.0.0.1:5500/index.html");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    color: #f5c542;
+    font-size: 32px;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.btn {
+    background: #f5c542;
+    color: #101d35;
+    padding: 14px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* CONTENT SECTIONS */
+
+.section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #f5c542;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.section p {
+    color: #d5dbea;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101d35;
+    text-align: center;
+    padding: 25px;
+    color: #f5c542;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+}
+team-subtitle {
+    margin-bottom: 35px;
+}
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.team-card {
+    background: #152744;
+    border: 1px solid #f5c542;
+    padding: 35px 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    background: #20385d;
+}
+
+.team-card h3 {
+    color: #f5c542;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.team-card p {
+    color: white;
+    font-size: 15px;
+}
+team-card h3 {
+    color: #ffd700;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+.team-card p {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+.team-logo {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
