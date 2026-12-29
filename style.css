@@ -297,7 +297,7 @@ team-card h3 {
             rgba(3, 12, 35, 0.55),
             rgba(3, 12, 35, 0.55)
         ),
-        url("img/kb.jpeg");
+        url("kb.jpeg");
 
     background-size: cover;
     background-position: center;
@@ -357,7 +357,7 @@ html, body {
     width: 100%;
     min-height: 100vh;
 
-    background-image: url("img/kb.jpeg");
+    background-image: url("kb.jpeg");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
