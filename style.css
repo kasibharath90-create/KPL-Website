@@ -212,3 +212,160 @@ team-card h3 {
     object-fit: contain;
     margin-bottom: 15px;
 }
+.players {
+    text-align: center;
+    padding: 30px;
+}
+
+.players h2 {
+    color: gold;
+    margin-bottom: 25px;
+}
+
+.player-card {
+    display: inline-block;
+    width: 180px;
+    background: #222;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 12px;
+}
+
+.player-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.score-card {
+    background: #111;
+    color: white;
+    padding: 15px;
+    margin-top: 12px;
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+
+.score-card h4 {
+    color: gold;
+    text-align: center;
+}
+
+.score-card p {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+.team-title {
+    cursor: pointer;
+    color: gold;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.team-players {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.player-card {
+    background: #142b4c;
+    color: white;
+    border: 1px solid gold;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.player-card summary {
+    cursor: pointer;
+    color: gold;
+    font-weight: bold;
+    padding: 10px;
+}
+/* KPL PROFESSIONAL THEME */
+
+    body {
+    margin: 0;
+    padding: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(3, 12, 35, 0.55),
+            rgba(3, 12, 35, 0.55)
+        ),
+        url("../img/gully-cricket.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+header {
+    background: #081426;
+    border-bottom: 2px solid #d8ac48;
+}
+
+section h2 {
+    color: #e8b94e;
+}
+
+.team-card,
+.player-card,
+.score-card,
+.match-card {
+    background: #12243d;
+    border: 1px solid #d8ac48;
+    border-radius: 12px;
+    padding: 18px;
+    color: #ffffff;
+}
+
+button,
+.btn {
+    background: #d8ac48;
+    color: #081426;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+    background: #f4d27a;
+}
+
+footer {
+    background: #081426;
+    color: #e8b94e;
+    border-top: 1px solid #d8ac48;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("img/kb.jpeg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
