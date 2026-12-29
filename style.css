@@ -346,26 +346,27 @@ footer {
     color: #e8b94e;
     border-top: 1px solid #d8ac48;
 }
-html, body {
+body {
     margin: 0;
     padding: 0;
-    width: 100%;
-    min-height: 100%;
+    background: #080d18;
 }
 
+/* Only Home Background */
 .hero {
-    width: 100%;
-    min-height: 100vh;
-
     background-image: url("bharath.jpeg");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
+    background-attachment: scroll;
+    min-height: 100vh;
+}
 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    position: relative;
+/* Other Website Sections */
+#about,
+#teams,
+#matches,
+#contact {
+    background-color: #080d18;
+    background-image: none;
 }
